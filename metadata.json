@@ -1,0 +1,6 @@
+{
+  "name": "Text Formatter",
+  "description": "Convertitore di testo in formati speciali (grassetto, corsivo, cerchiato, ecc.) per post accattivanti su LinkedIn, Instagram e altri social network.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
